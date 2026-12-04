@@ -1,12 +1,21 @@
-## Hi there 👋
+# 🐍 42 Python Journey
 
-<!--
+Welcome! This organization groups all my projects from the **42 Python curriculum**.
 
-**Here are some ideas to get you started:**
+## 📚 Projects
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+| Project | Description |
+|---------|-------------|
+| [project_name](link) | Short description |
+| [project_name](link) | Short description |
+
+## 🛠️ Tools
+
+- Python 3
+- flake8 (PEP 8)
+- Git
+
+## 📫 Contact
+
+- GitHub: [@yourusername](https://github.com/yourusername)
+- 42 intra: yourlogin
