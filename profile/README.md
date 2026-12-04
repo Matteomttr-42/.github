@@ -103,6 +103,7 @@ Every project is checked against the same criteria before submission:
 git clone https://github.com/Matteomttr-42/<project_name>.git
 cd <project_name>
 make    # C projects only
+python3 <file_name>    # python projects only
 ```
 
 Each repository includes its own README with detailed instructions.
