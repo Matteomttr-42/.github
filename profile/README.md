@@ -65,7 +65,7 @@ contributors are credited in each repository.
 | Status | Project |
 |--------|---------|
 | ✅ Completed | libft, ft_printf, get_next_line, push_swap, python_module_00 |
-| 🚧 In progress | python_module_01 |
+| 🚧 In progress | python_module_01, Born2beroot |
 
 ---
 
