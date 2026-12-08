@@ -70,12 +70,12 @@ contributors are credited in each repository.
 | Area | Tools | Standard |
 |------|-------|----------|
 | C | `cc`, `Makefile`, `valgrind` | [Norminette](https://github.com/42School/norminette) |
-| Python | Python 3, `flake8` | PEP 8 |
+| Python | Python 3, `flake8`, `mypy --strict` | PEP 8 |
 | Collaboration | Git, GitHub | Branches, pull requests, code reviews |
 
 Every project is checked against the same criteria before submission:
 
-- **Style:** no Norminette (C) or flake8 (Python) errors
+- **Style:** no Norminette (C) or flake8 and mypy --strict (Python) errors
 - **Memory safety:** no leaks or invalid accesses, verified with `valgrind`
 - **Compilation:** builds with `-Wall -Wextra -Werror`
 - **Testing:** edge cases tested manually and with custom test files
