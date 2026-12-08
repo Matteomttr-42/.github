@@ -9,10 +9,6 @@
 [![Email](https://img.shields.io/badge/Email-mamatter%40student.42angouleme.fr-D14836?logo=gmail&logoColor=white)](mailto:mamatter@student.42angouleme.fr)
 ![42 intra](https://img.shields.io/badge/42%20intra-mamatter-000000?logo=42&logoColor=white)
 
-![C](https://img.shields.io/badge/C-Norminette-blue?logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-flake8-yellow?logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-version%20control-orange?logo=git&logoColor=white)
-
 [About](#about) · [Contact](#contact) · [Projects](#projects) · [Roadmap](#roadmap) · [Standards](#tools-and-quality-standards) · [Usage](#usage)
 
 </div>
