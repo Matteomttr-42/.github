@@ -52,7 +52,7 @@ contributors are credited in each repository.
 
 | Project | Description | Key Concepts | Team |
 |---------|-------------|--------------|------|
-| [python_module_00](https://github.com/Matteomttr-42/module_python_00) | Introduction to Python | Core language, PEP 8 | Individual |
+| [python_module_00](https://github.com/Matteomttr-42/python_module_00) | Introduction to Python | Core language, PEP 8 | Individual |
 
 ---
 
