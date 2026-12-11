@@ -55,14 +55,21 @@ contributors are credited in each repository.
 | [python_module_00](https://github.com/Matteomttr-42/python_module_00) | Introduction to Python | Core language, PEP 8 | Individual |
 | [python_module_01](https://github.com/Matteomttr-42/python_module_01) | Introduction to the Python class | Core language, PEP 8 | Individual |
 
+
+### Other
+
+| Project | Description | Key Concepts | Team |
+|---------|-------------|--------------|------|
+| [born2beroot](https://github.com/Matteomttr-42/born2beroot) | Introduction to create and configure a virtual machine | Bash | Individual |
+
 ---
 
 ## Roadmap
 
 | Status | Project |
 |--------|---------|
-| ✅ Completed | libft, ft_printf, get_next_line, push_swap, python_module_00, python_module_01 |
-| 🚧 In progress | python_module_02, Born2beroot |
+| ✅ Completed | libft, ft_printf, get_next_line, push_swap, python_module_00, python_module_01, born2beroot |
+| 🚧 In progress | python_module_02 |
 
 ---
 
