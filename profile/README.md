@@ -55,8 +55,8 @@ contributors are credited in each repository.
 | [python_module_00](https://github.com/Matteomttr-42/python_module_00) | Introduction to Python | Core language, PEP 8 | Individual |
 | [python_module_01](https://github.com/Matteomttr-42/python_module_01) | Introduction to the Python class | Core language, PEP 8 | Individual |
 | [python_module_02](https://github.com/Matteomttr-42/python_module_02) | Introduction to the Python try and except | Core language, PEP 8 | Individual |
-| [python_module_03](https://github.com/Matteomttr-42/python_module_03) | 🚧 In progress | Core language, PEP 8 | Individual |
-| [python_module_04](https://github.com/Matteomttr-42/python_module_04) | 🚧 In progress | Core language, PEP 8 | Individual |
+| [python_module_03](https://github.com/Matteomttr-42/python_module_03) | Introduction to the Python tuple, set, dict and list | Core language, PEP 8 | Individual |
+| [python_module_04](https://github.com/Matteomttr-42/python_module_04) | Introduction to the Python open, read and write in file | Core language, PEP 8 | Individual |
 
 
 ### Other
