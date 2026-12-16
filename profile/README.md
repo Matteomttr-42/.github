@@ -33,12 +33,12 @@ Each repository contains the source code, build instructions and documentation f
 
 ### C
 
-| Project | Description | Key concepts | Team |
-|:--------|:------------|:-------------|:-----|
-| [**libft**](https://github.com/Matteomttr-42/libft) | Custom implementation of the C standard library | Memory management, strings, linked lists | Individual |
-| [**ft_printf**](https://github.com/Matteomttr-42/ft_printf) | Recreation of the C `printf` function | Variadic functions, formatted output | Individual |
-| [**get_next_line**](https://github.com/Matteomttr-42/get_next_line) | Line-by-line reading from a file descriptor | File descriptors, static variables, buffering | Individual |
-| [**push_swap**](https://github.com/Matteomttr-42/push_swap) | Sorting with two stacks and a limited set of operations | Sorting algorithms, complexity analysis | Pair: [Quentin](https://github.com/Mavicmantor) |
+| Project | Description | Key concepts | Team | Status |
+|:--------|:------------|:-------------|:-----|:------:|
+| [**libft**](https://github.com/Matteomttr-42/libft) | Custom implementation of the C standard library | Memory management, strings, linked lists | Individual | ✅ |
+| [**ft_printf**](https://github.com/Matteomttr-42/ft_printf) | Recreation of the C `printf` function | Variadic functions, formatted output | Individual | ✅ |
+| [**get_next_line**](https://github.com/Matteomttr-42/get_next_line) | Line-by-line reading from a file descriptor | File descriptors, static variables, buffering | Individual | ✅ |
+| [**push_swap**](https://github.com/Matteomttr-42/push_swap) | Sorting with two stacks and a limited set of operations | Sorting algorithms, complexity analysis | Pair: [Quentin](https://github.com/Mavicmantor) | ✅ |
 
 ### Python
 
@@ -54,13 +54,13 @@ Each repository contains the source code, build instructions and documentation f
 | [**python_module_09**](https://github.com/Matteomttr-42/python_module_09) | Module 09 | Core language, PEP 8 | Individual | 🚧 |
 | [**python_module_10**](https://github.com/Matteomttr-42/python_module_10) | Module 10 | Core language, PEP 8 | Individual | 🚧 |
 
-✅ Completed · 🚧 In progress
-
 ### System Administration
 
 | Project | Description | Key concepts | Team |
 |:--------|:------------|:-------------|:-----|
-| [**born2beroot**](https://github.com/Matteomttr-42/born2beroot) | Introduction to creating and configuring a virtual machine | Virtualization, Bash | Individual |
+| [**born2beroot**](https://github.com/Matteomttr-42/born2beroot) | Introduction to creating and configuring a virtual machine | Virtualization, Bash | Individual | ✅ |
+
+✅ Completed · 🚧 In progress
 
 ---
 
