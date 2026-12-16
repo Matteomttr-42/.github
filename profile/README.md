@@ -56,8 +56,8 @@ Each repository contains the source code, build instructions and documentation f
 
 ### System Administration
 
-| Project | Description | Key concepts | Team |
-|:--------|:------------|:-------------|:-----|
+| Project | Description | Key concepts | Team | Status |
+|:--------|:------------|:-------------|:-----|:------:|
 | [**born2beroot**](https://github.com/Matteomttr-42/born2beroot) | Introduction to creating and configuring a virtual machine | Virtualization, Bash | Individual | ✅ |
 
 ✅ Completed · 🚧 In progress
